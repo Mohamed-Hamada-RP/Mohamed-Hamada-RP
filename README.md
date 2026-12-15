@@ -1,7 +1,7 @@
 <!-- Mohamed Hamada GitHub Profile README -->
 
 <p align="center">
-  <img src="assets/banner.svg" alt="Mohamed Hamada - DevOps and DevSecOps Engineer" width="100%"/>
+  <img src="assets/icons/banner.svg" alt="Mohamed Hamada - DevOps and DevSecOps Engineer" width="100%"/>
 </p>
 
 <p align="center">
