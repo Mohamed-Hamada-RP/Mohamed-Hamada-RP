@@ -1,10 +1,10 @@
 <!-- Mohamed Hamada GitHub Profile README -->
 
 <h1 align="center">Hi 👋, I'm Mohamed Hamada</h1>
-<h3 align="center">Python Developer | DevOps Learner</h3>
+<h3 align="center"> DevOps Engineer</h3>
 
 <p align="center">
-  Passionate about backend development, Linux systems, and building scalable DevOps solutions.
+  Passionate about Linux systems, and building scalable DevOps solutions.
 </p>
 
 ---
@@ -12,7 +12,7 @@
 ### 👤 About Me
 
 <p align="center">
-  I'm a backend developer with a strong foundation in Python and Linux system administration.<br>
+  I'm a DevOps Egineer with a strong foundation in Python and Linux system administration.<br>
   Currently transitioning into the DevOps field with hands-on practice in Docker, Jenkins, and Kubernetes.<br>
   I’m actively learning about cloud platforms (AWS, Azure, GCP) and Infrastructure as Code (Terraform, Ansible).<br>
   My long-term goal is to become a professional DevOps Engineer and eventually a Cloud Architect.<br>
