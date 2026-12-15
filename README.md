@@ -31,7 +31,7 @@
 name:        Mohamed Hamada
 role:        Entry-level DevOps / DevSecOps Engineer
 location:    Cairo, Egypt
-education:   B.Sc. in Information Technology (2026), Mansoura University
+education:   B.Sc. FCIS (2026), Mansoura University
 experience:  260+ hours of hands-on DevOps training
 focus:
   - CI/CD pipelines with Jenkins, GitHub Actions, and Argo CD
