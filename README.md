@@ -1,7 +1,7 @@
 <!-- Mohamed Hamada GitHub Profile README -->
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=170&section=header&text=Mohamed%20Hamada&fontColor=ffffff&fontSize=44&fontAlignY=38&animation=fadeIn&desc=DevOps%20%26%20DevSecOps%20Engineer&descSize=18&descAlignY=60" alt="Mohamed Hamada - DevOps and DevSecOps Engineer"/>
+  <img src="assets/banner.svg" alt="Mohamed Hamada - DevOps and DevSecOps Engineer" width="100%"/>
 </p>
 
 <p align="center">
@@ -16,7 +16,10 @@
     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/google/google-original.svg" height="32" alt="Email"/>
   </a> &nbsp;&nbsp;
   <a href="https://github.com/Mohamed-Hamada-RP" target="_blank">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="32" alt="GitHub"/>
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/icons/github-dark.svg"/>
+      <img src="assets/icons/github-light.svg" height="32" alt="GitHub"/>
+    </picture>
   </a>
 </p>
 
@@ -33,7 +36,7 @@ experience:  260+ hours of hands-on DevOps training
 focus:
   - CI/CD pipelines with Jenkins, GitHub Actions, and Argo CD
   - Containerization with Docker and Kubernetes
-  - DevSecOps: SonarQube, OWASP Dependency-Check, Trivy
+  - Security scanning with SonarQube, OWASP Dependency-Check, and Trivy
   - Monitoring with Prometheus and Grafana on AWS
 currently:   NTI HireReady Professional DevSecOps Engineering Program
 preparing:   DASA DevOps Fundamentals, Certified DevSecOps Professional
@@ -47,19 +50,27 @@ contact:     Mohamed.Hamada.Dev@gmail.com
 
 <p align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="42" alt="Linux"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ubuntu/ubuntu-plain.svg" height="42" alt="Ubuntu"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ubuntu/ubuntu-original.svg" height="42" alt="Ubuntu"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redhat/redhat-original.svg" height="42" alt="Red Hat"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" height="42" alt="Bash"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/icons/bash-dark.svg"/>
+    <img src="assets/icons/bash-light.svg" height="42" alt="Bash"/>
+  </picture>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="42" alt="Python"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="42" alt="Git"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="42" alt="GitHub"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/icons/github-dark.svg"/>
+    <img src="assets/icons/github-light.svg" height="42" alt="GitHub"/>
+  </picture>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jenkins/jenkins-original.svg" height="42" alt="Jenkins"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/githubactions/githubactions-original.svg" height="42" alt="GitHub Actions"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/argocd/argocd-original.svg" height="42" alt="Argo CD"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="42" alt="Docker"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-plain.svg" height="42" alt="Kubernetes"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/openshift/openshift-original.svg" height="42" alt="OpenShift"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" height="42" alt="AWS"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/icons/aws-dark.svg"/>
+    <img src="assets/icons/aws-light.svg" height="42" alt="AWS"/>
+  </picture>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/terraform/terraform-original.svg" height="42" alt="Terraform"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ansible/ansible-original.svg" height="42" alt="Ansible"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/prometheus/prometheus-original.svg" height="42" alt="Prometheus"/>
@@ -124,11 +135,6 @@ contact:     Mohamed.Hamada.Dev@gmail.com
 ### GitHub Activity
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Mohamed-Hamada-RP&show_icons=true&theme=transparent&hide_border=true&title_color=2c5364&icon_color=2c5364&text_color=6e7681" alt="GitHub stats"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mohamed-Hamada-RP&layout=compact&theme=transparent&hide_border=true&title_color=2c5364&text_color=6e7681" alt="Most used languages"/>
-</p>
-
-<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Mohamed-Hamada-RP/Mohamed-Hamada-RP/output/github-snake-dark.svg"/>
     <img alt="Contribution graph snake animation" src="https://raw.githubusercontent.com/Mohamed-Hamada-RP/Mohamed-Hamada-RP/output/github-snake.svg"/>
@@ -138,7 +144,3 @@ contact:     Mohamed.Hamada.Dev@gmail.com
 ---
 
 <p align="center"><i>"Your skills don't define your limit. Your dedication does."</i></p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=100&section=footer" alt=""/>
-</p>
