@@ -1,7 +1,7 @@
 <!-- Mohamed Hamada GitHub Profile README -->
 
 <p align="center">
-  <img src="assets/icons/banner.svg" alt="Mohamed Hamada - DevOps and DevSecOps Engineer" width="100%"/>
+  <img src="assets/icons/banner.svg" alt="Mohamed Hamada - DevOps  Engineer" width="100%"/>
 </p>
 
 <p align="center">
@@ -29,7 +29,7 @@
 
 ```yaml
 name:        Mohamed Hamada
-role:        Entry-level DevOps / DevSecOps Engineer
+role:        Entry-level DevOps Engineer
 location:    Cairo, Egypt
 education:   B.Sc. FCIS (2026), Mansoura University
 experience:  260+ hours of hands-on DevOps training
